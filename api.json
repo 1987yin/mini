@@ -119,6 +119,15 @@
             }
         },
         {
+            "key": "ysp", 
+            "name": "央视频",
+            "type": 3,
+            "api": "https://gh-proxy.org/github.com/Tomy898/ysp-cctv-source/raw/refs/heads/main/ysp-fongmi.py",
+            "searchable": 1,
+            "quickSearch": 1,
+            "ext": {"port": 8899}
+        }
+        {
             "key": "移动",
             "name": "移动｜4K",
             "type": 3,
@@ -3529,12 +3538,6 @@
             "ua": "okhttp/3.15",
             "logo": "https://live.zbds.top/logo/{name}.png",
             "epg": "http://epg.51zmt.top:8000/api/i/?ch={name}&date={date}"
-        },
-        {
-            "name": "央视频直播",
-            "api": "https://gh-proxy.org/https://github.com/Tomy898/ysp-cctv-source/raw/refs/heads/main/ysp-fongmi.py",
-            "url": "ysp://all",
-            "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
         },
         {
             "name": "WebView(点击切换)",
