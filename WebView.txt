@@ -219,7 +219,7 @@ CGTN纪录片,http://101.201.69.226:7076/ysp.php?token=adf43b2f8ebf16fdefe0995af
 兵团卫视,http://101.201.69.226:7076/ysp.php?token=795a937bc8f756343d41eed232ad43&id=%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86
 河南卫视,http://101.201.69.226/henan.php?token=225f267fda0f0ac38d829b16e6aea8
 
-央视高码,#group#
+央视高码,#genre#
 CCTV-1 综合,http://192.168.3.66:8767/cctv1.m3u8
 CCTV-2 财经,http://192.168.3.66:8767/cctv2.m3u8
 CCTV-3 综艺,http://192.168.3.66:8767/cctv3.m3u8
