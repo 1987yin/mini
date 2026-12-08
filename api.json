@@ -3535,7 +3535,7 @@
             "api": "https://gh-proxy.org/https://github.com/Tomy898/ysp-cctv-source/raw/refs/heads/main/ysp-fongmi.py",
             "url": "ysp://all",
             "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
-        }
+        },
         {
             "name": "WebView(点击切换)",
             "type": 0,
