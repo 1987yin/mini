@@ -126,7 +126,7 @@
             "searchable": 1,
             "quickSearch": 1,
             "ext": {"port": 8899}
-        }
+        },
         {
             "key": "移动",
             "name": "移动｜4K",
