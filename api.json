@@ -119,15 +119,6 @@
             }
         },
         {
-            "key": "ysp", 
-            "name": "央视频",
-            "type": 3,
-            "api": "https://gh-proxy.org/github.com/Tomy898/ysp-cctv-source/raw/refs/heads/main/ysp-fongmi.py",
-            "searchable": 1,
-            "quickSearch": 1,
-            "ext": {"port": 8899}
-        },
-        {
             "key": "移动",
             "name": "移动｜4K",
             "type": 3,
